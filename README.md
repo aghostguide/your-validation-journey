@@ -1,3 +1,5 @@
+![A GHOST Guide — Your Validation Journey](00-Cover.png)
+
 # A GHOST Guide
 ## Your Validation Journey
 
